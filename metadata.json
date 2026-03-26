@@ -1,0 +1,5 @@
+{
+  "name": "College ERP Portal",
+  "description": "A comprehensive student ERP portal system for a college with separate login portals for students, teachers, and admins.",
+  "requestFramePermissions": []
+}
